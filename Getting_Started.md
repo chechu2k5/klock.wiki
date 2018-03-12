@@ -12,8 +12,8 @@
 8. Solder and cleaning flux
 9. Dupont jumper cables as required
 
-![RTC](images/rtc.png)
-![Files](images/tm1637.png)
+[[images/rtc.png|rtc.png]]
+[[images/tm1637.png|tm1637.png]]
 
 I picked up (1), (2), (3) and (5) from a local dollar tree store and ordered (4), (6) & (7) and (9) off aliexpress. I suppose you could probably find all of them on aliexpress as well.
 
@@ -23,7 +23,7 @@ I picked up (1), (2), (3) and (5) from a local dollar tree store and ordered (4)
 2. Soldering Iron, Solder and cleaning flux
 3. Some stationary - pencil & ruler - to measure and mark the openings
 
-![Files](images/files.png)
+[[images/files.png|files.png]]
 
 ## Case
 
