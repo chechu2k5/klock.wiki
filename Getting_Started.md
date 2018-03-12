@@ -2,7 +2,7 @@
 
 ## The bill of materials and consumables
 
-1. 1 nos small cardboard/paper-mache box with lid (~3"x3"x3"). This houses the rest of the electronics (~$1)
+1. 1 nos small cardboard/paper-mache box with lid (~ 3"x3"x3"). This houses the rest of the electronics (~$1)
 2. 1 nos USB A to micro USB cable to program/power supply (~$1)
 3. 1 nos 5V 1A USB charger for power supply (~$1)
 4. 1 nos Wemos ESP8266 D1 mini module - brains of the clock (~$2.6)
