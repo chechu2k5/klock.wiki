@@ -11,8 +11,8 @@ This is also one of my first DIY projects that got anywhere to a state I can cal
 
 Here are a couple of pictures ...
 
-[[/images/on.png|ON.png]]
-[[/images/off.png|OFF.png]]
+[[/images/ON.png|ON.png]]
+[[/images/OFF.png|OFF.png]]
 
 # Okay .. looks somewhat interesting ... what can it do ?
 
