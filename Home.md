@@ -27,4 +27,4 @@ Here are a couple of pictures ...
 
 # Cool ... How do I make one myself ?
 
-See the [Getting Started](Getting_Started.md) page
+See the [Getting Started](Getting_Started) page
