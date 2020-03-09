@@ -15,7 +15,7 @@
 [[images/rtc.png|rtc.png]]
 [[images/tm1637.png|tm1637.png]]
 
-I picked up (1), (2), (3) and (5) from a local dollar tree store and ordered (4), (6) & (7) and (9) off aliexpress. I suppose you could probably find all of them on aliexpress as well.
+I picked up (1), (2) and (3)  from a local dollar tree store and ordered (4), (5), (6) & (7) and (9) off aliexpress. I suppose you could probably find all of them on aliexpress as well.
 
 ## Tools Required
 
